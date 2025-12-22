@@ -6,3 +6,12 @@ xgboost
 matplotlib
 seaborn
 Pillow
+
+streamlit
+pandas
+numpy
+scikit-learn
+plotly
+pillow
+xgboost
+
